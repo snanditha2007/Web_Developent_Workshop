@@ -1,0 +1,47 @@
+h1{
+    background-color:red;
+    color:aqua;
+    text-align:center;
+    font-family:Haettenschweiler;
+    font-size:50px;
+    font-weight:bold;
+
+}
+h2{
+    background-color:blue;
+    color:yellow;
+    text-align:center;
+    font-family:cursive;
+    font-size:10px
+}
+h3{
+    background-color:brown;
+    color:pink;
+    text-align:center;
+    font-family:  monospace;
+    font-size:50px;
+    border-radius:20px;
+    padding:80px;
+    margin:margin-left;
+    background-image:url("images.jpg")
+}
+h1:hover{
+    color:antiquewhite;
+    background-color:black;
+}
+h1:active{
+    color:cadetblue;
+    background-color:darkgreen;
+}
+    h4{
+        background-color:blueviolet;
+        color:black;
+        text-align:center;
+        font-family:serif;
+        border:5px solid pink;
+        border-radius:100%;
+    }
+    h5{
+        background-color:beige;
+    }
+}
